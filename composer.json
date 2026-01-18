@@ -1,0 +1,12 @@
+{
+    "name": "rajen/workshop-8",
+    "authors": [
+        {
+            "name": "Bishal Budhathoki",
+            "email": "raawan004@gmail.com"
+        }
+    ],
+    "require": {
+        "jenssegers/blade": "1.4.0"
+    }
+}
